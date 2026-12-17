@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Defense-Mission-Planning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Defense-Mission-Planning?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Defense-Mission-Planning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Defense-Mission-Planning?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,81 +58,81 @@ Historically **concentrated** among legacy defense primes (Lockheed Martin, Nort
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Modern, self-hosted open-source project and operational task management platform offering Kanban boards, sprint cycles, timelines, and modular issue tracking as an alternative to Asana/Monday.com.
 
-- **[Focalboard](https://github.com/mattermost/focalboard)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/focalboard?style=social&color=white)](https://github.com/mattermost/focalboard/stargazers)  
+- **[Focalboard](https://github.com/mattermost/focalboard)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/focalboard?style=social&color=white)](https://github.com/mattermost/focalboard/stargazers)  
   Open-source, self-hosted project management and operational coordination workspace built for air-gapped and sovereign teams needing structured boards, tables, and calendars.
 
-- **[OpenProject](https://github.com/opf/openproject)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
+- **[OpenProject](https://github.com/opf/openproject)** [![GitHub_Stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers)  
   Comprehensive open-source project and program management suite featuring interactive Gantt charts, work breakdown structures (WBS), resource planning, and milestone tracking.
 
-- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** [![GitHub stars](https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white)](https://github.com/ArduPilot/ardupilot/stargazers)  
+- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** [![GitHub_Stars](https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white)](https://github.com/ArduPilot/ardupilot/stargazers)  
   Trusted, versatile open-source autopilot system supporting multi-copters, traditional helicopters, fixed-wing aircraft, rovers, and autonomous underwater vehicles.
 
-- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub_Stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
   Open-source 3D geospatial globe and map engine widely used in defense mission planners to visualize 3D terrain, line-of-sight cones, airspace corridors, and time-dynamic vehicle trajectories.
 
-- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub_Stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
   Leading open-source Geographic Information System (GIS) for mission terrain analysis, Digital Elevation Model (DEM) viewshed calculation, least-cost path routing, and NATO/MIL-STD symbology rendering.
 
-- **[OR-Tools (Google)](https://github.com/google/or-tools)** [![GitHub stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[OR-Tools (Google)](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Industry-leading open-source combinatorial optimization suite for solving complex mission scheduling, vehicle routing problems (VRP), aerial refueling assignments, and resource allocation.
 
-- **[PX4-Autopilot](https://github.com/PX4/PX4-Autopilot)** [![GitHub stars](https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white)](https://github.com/PX4/PX4-Autopilot/stargazers)  
+- **[PX4-Autopilot](https://github.com/PX4/PX4-Autopilot)** [![GitHub_Stars](https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white)](https://github.com/PX4/PX4-Autopilot/stargazers)  
   Professional-grade open-source flight control software for drones and uncrewed vehicles, providing modular mission planning, offboard autonomy APIs, and MAVLink integration.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
   High-performance open-source WebGL geospatial visualization tool for analyzing large-scale historical mission tracks, logistics flows, and regional activity heatmaps.
 
-- **[OSRM (Open Source Routing Machine)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
+- **[OSRM (Open Source Routing Machine)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub_Stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
   Ultra-fast C++ routing engine for shortest-path road network calculations and convoy distance matrices.
 
-- **[OpenDroneMap (ODM)](https://github.com/OpenDroneMap/ODM)** [![GitHub stars](https://img.shields.io/github/stars/OpenDroneMap/ODM?style=social&color=white)](https://github.com/OpenDroneMap/ODM/stargazers)  
+- **[OpenDroneMap (ODM)](https://github.com/OpenDroneMap/ODM)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenDroneMap/ODM?style=social&color=white)](https://github.com/OpenDroneMap/ODM/stargazers)  
   Open-source photogrammetry toolkit for turning aerial drone imagery into 2D orthomosaics, 3D terrain models, and elevation maps for mission planning.
 
-- **[Valhalla](https://github.com/valhalla/valhalla)** [![GitHub stars](https://img.shields.io/github/stars/valhalla/valhalla?style=social&color=white)](https://github.com/valhalla/valhalla/stargazers)  
+- **[Valhalla](https://github.com/valhalla/valhalla)** [![GitHub_Stars](https://img.shields.io/github/stars/valhalla/valhalla?style=social&color=white)](https://github.com/valhalla/valhalla/stargazers)  
   High-performance open-source routing engine written in C++ featuring dynamic costing models, elevation-aware routing, time-distance matrices, and tiled graph updates for offline deployment.
 
-- **[Vikunja](https://github.com/go-vikunja/vikunja)** [![GitHub stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
+- **[Vikunja](https://github.com/go-vikunja/vikunja)** [![GitHub_Stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers)  
   Lightweight, self-hosted open-source task and operational checklist platform supporting Gantt timelines, Kanban boards, and fine-grained team permissions.
 
-- **[QGroundControl](https://github.com/mavlink/qgroundcontrol)** [![GitHub stars](https://img.shields.io/github/stars/mavlink/qgroundcontrol?style=social&color=white)](https://github.com/mavlink/qgroundcontrol/stargazers)  
+- **[QGroundControl](https://github.com/mavlink/qgroundcontrol)** [![GitHub_Stars](https://img.shields.io/github/stars/mavlink/qgroundcontrol?style=social&color=white)](https://github.com/mavlink/qgroundcontrol/stargazers)  
   Flagship open-source cross-platform Ground Control Station (GCS) and mission planner for PX4 and ArduPilot drones, featuring 3D waypoint editing, survey grid generation, geofencing, and live telemetry.
 
-- **[Mesa](https://github.com/projectmesa/mesa)** [![GitHub stars](https://img.shields.io/github/stars/projectmesa/mesa?style=social&color=white)](https://github.com/projectmesa/mesa/stargazers)  
+- **[Mesa](https://github.com/projectmesa/mesa)** [![GitHub_Stars](https://img.shields.io/github/stars/projectmesa/mesa?style=social&color=white)](https://github.com/projectmesa/mesa/stargazers)  
   Open-source agent-based modeling (ABM) framework in Python for simulating multi-agent tactical behaviors, swarm coordination, and emergent operational scenarios.
 
-- **[Mission Planner](https://github.com/ArduPilot/MissionPlanner)** [![GitHub stars](https://img.shields.io/github/stars/ArduPilot/MissionPlanner?style=social&color=white)](https://github.com/ArduPilot/MissionPlanner/stargazers)  
+- **[Mission Planner](https://github.com/ArduPilot/MissionPlanner)** [![GitHub_Stars](https://img.shields.io/github/stars/ArduPilot/MissionPlanner?style=social&color=white)](https://github.com/ArduPilot/MissionPlanner/stargazers)  
   Full-featured open-source ground control station and mission planning suite for ArduPilot vehicles supporting autonomous terrain-following waypoints, rally points, and hardware-in-the-loop simulation.
 
-- **[JSBSim](https://github.com/JSBSim-Team/jsbsim)** [![GitHub stars](https://img.shields.io/github/stars/JSBSim-Team/jsbsim?style=social&color=white)](https://github.com/JSBSim-Team/jsbsim/stargazers)  
+- **[JSBSim](https://github.com/JSBSim-Team/jsbsim)** [![GitHub_Stars](https://img.shields.io/github/stars/JSBSim-Team/jsbsim?style=social&color=white)](https://github.com/JSBSim-Team/jsbsim/stargazers)  
   Open-source, multi-platform 6-DoF flight dynamics model (FDM) used to simulate fixed-wing aircraft performance and fuel burn during flight planning.
 
-- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub_Stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
   Spatial database extender for PostgreSQL enabling complex 3D geofencing, corridor intersections, and proximity queries for mission backends.
 
-- **[OpenRouteService](https://github.com/GIScience/openrouteservice)** [![GitHub stars](https://img.shields.io/github/stars/GIScience/openrouteservice?style=social&color=white)](https://github.com/GIScience/openrouteservice/stargazers)  
+- **[OpenRouteService](https://github.com/GIScience/openrouteservice)** [![GitHub_Stars](https://img.shields.io/github/stars/GIScience/openrouteservice?style=social&color=white)](https://github.com/GIScience/openrouteservice/stargazers)  
   Open-source multi-modal routing and logistics engine built on OpenStreetMap supporting custom vehicle profiles, isochrone reachability polygons, and convoy route optimization.
 
-- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Open-source constraint satisfaction and planning engine in Java/Python for optimizing crew rosters, maintenance schedules, fleet routing, and multi-constraint mission timelines.
 
-- **[Gazebo](https://github.com/gazebosim/gz-sim)** [![GitHub stars](https://img.shields.io/github/stars/gazebosim/gz-sim?style=social&color=white)](https://github.com/gazebosim/gz-sim/stargazers)  
+- **[Gazebo](https://github.com/gazebosim/gz-sim)** [![GitHub_Stars](https://img.shields.io/github/stars/gazebosim/gz-sim?style=social&color=white)](https://github.com/gazebosim/gz-sim/stargazers)  
   Open-source 3D robotics and multi-domain mission simulator enabling defense engineers to test autonomous drone, rover, and sensor mission plans in realistic physics environments before field deployment.
 
-- **[OpenCPN](https://github.com/OpenCPN/OpenCPN)** [![GitHub stars](https://img.shields.io/github/stars/OpenCPN/OpenCPN?style=social&color=white)](https://github.com/OpenCPN/OpenCPN/stargazers)  
+- **[OpenCPN](https://github.com/OpenCPN/OpenCPN)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCPN/OpenCPN?style=social&color=white)](https://github.com/OpenCPN/OpenCPN/stargazers)  
   Popular open-source maritime chart plotter and voyage planning software supporting ENC/RNC nautical charts, AIS vessel tracking, weather routing, and tactical waypoint navigation.
 
-- **[GRASS GIS](https://github.com/OSGeo/grass)** [![GitHub stars](https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white)](https://github.com/OSGeo/grass/stargazers)  
+- **[GRASS GIS](https://github.com/OSGeo/grass)** [![GitHub_Stars](https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white)](https://github.com/OSGeo/grass/stargazers)  
   Powerful open-source geospatial modeling and spatial analysis engine offering advanced visibility/viewshed computation, hydrological modeling, and off-road mobility cost-surface routing.
 
-- **[ATAK / FreeTAKServer (Team Awareness Kit Ecosystem)](https://github.com/FreeTAKTeam/FreeTAKServer)** [![GitHub stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTAKServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTAKServer/stargazers)  
+- **[ATAK / FreeTAKServer (Team Awareness Kit Ecosystem)](https://github.com/FreeTAKTeam/FreeTAKServer)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTAKServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTAKServer/stargazers)  
   Open-source tactical situational awareness and mission coordination platform supporting Cursor-on-Target (CoT) map markers, route planning, geofences, and real-time blue-force tracking.
 
-- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
+- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub_Stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
   Pure JavaScript open-source library for rendering standardized NATO APP-6 and US MIL-STD-2525 military unit, equipment, and tactical graphic symbols on mission maps.
 
 - **[SimPy](https://gitlab.com/team-simpy/simpy)** *(GitLab)*  
