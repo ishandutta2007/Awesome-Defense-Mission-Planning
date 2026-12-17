@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0d1b2a" />
+      <stop offset="100%" stop-color="#112236" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#4facfe" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b324b" stroke-width="0.8" opacity="0.5" />
+    </pattern>
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bgGrad)" rx="12" />
+  <rect width="1200" height="320" fill="url(#grid)" rx="12" />
+
+  <!-- Animated Radar & Telemetry (Background Layer) -->
+  <g transform="translate(980, 160)" opacity="0.65">
+    <circle r="110" fill="url(#radarGlow)" />
+    <circle r="105" fill="none" stroke="#1e4976" stroke-width="1.2" stroke-dasharray="4 4" />
+    <circle r="70" fill="none" stroke="#1e4976" stroke-width="1" />
+    <circle r="35" fill="none" stroke="#1e4976" stroke-width="1" />
+    <line x1="-110" y1="0" x2="110" y2="0" stroke="#1e4976" stroke-width="0.8" />
+    <line x1="0" y1="-110" x2="0" y2="110" stroke="#1e4976" stroke-width="0.8" />
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 105 0 A 105 105 0 0 0 74.2 -74.2 Z" fill="#00f2fe" opacity="0.18" />
+      <line x1="0" y1="0" x2="105" y2="0" stroke="#00f2fe" stroke-width="1.5" opacity="0.7" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite" />
+    </g>
+    <!-- Pulsing Target Blips -->
+    <circle cx="-45" cy="-30" r="4" fill="#00f2fe">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="50" cy="40" r="3.5" fill="#4facfe">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Flight Path Line (Background Layer) -->
+  <path d="M 60 270 Q 320 220 580 255 T 1120 225" fill="none" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.35">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Text (Guaranteed Clear & Unobstructed) -->
+  <g transform="translate(60, 105)">
+    <rect x="0" y="-36" width="210" height="24" rx="12" fill="#0f2942" stroke="#00f2fe" stroke-width="1" opacity="0.9" />
+    <text x="105" y="-20" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#00f2fe" text-anchor="middle" letter-spacing="1.5">CURATED ECOSYSTEM</text>
+
+    <text x="0" y="25" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Defense Mission Planning
+    </text>
+    <rect x="0" y="42" width="120" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <text x="0" y="76" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#b8d0e8">
+      Joint Mission Planning • Ground Control Stations • 3D Geospatial &amp; Terrain Routing • Wargaming &amp; Logistics
+    </text>
+  </g>
+</svg>
