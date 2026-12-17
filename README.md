@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Mission Planning (Gotham & Gaia)](https://palantir.com)**  
-
-  Collaborative geospatial mission planning platform allowing commanders and operators to synchronize multi-domain assets, model terrain constraints, manage intelligence overlays, and execute real-time operational plans.
-
-
-
-- **[Anduril Lattice OS](https://anduril.com)**  
-
-  Autonomous mission command-and-control platform enabling operators to task unmanned air, ground, and maritime systems, define dynamic geofences, and coordinate multi-asset missions in real time.
-
-
-
-- **[Shield AI (Hivemind Mission Autonomy)](https://shield.ai)**  
-
-  Autonomous mission planning and execution software empowering drones and defense aircraft to dynamically re-plan routes and execute complex objectives in GPS- and communications-denied environments.
-
-
-
-- **[Esri ArcGIS Defense & Military Tools](https://esri.com)**  
-
-  Comprehensive enterprise geospatial intelligence (GEOINT) and mission planning suite providing 3D terrain analysis, viewshed/line-of-sight modeling, mobility corridors, and tactical symbology (MIL-STD-2525).
-
-
-
-- **[ForeFlight Military Flight Bag](https://foreflight.com)**  
-
-  Integrated electronic flight bag (EFB) and tactical aviation mission planning platform offering military charting, low-level route planning, airspace hazard overlays, and performance calculations.
-
-
-
-- **[Jeppesen Military Solutions (Boeing)](https://jeppesen.com)**  
-
-  Global aeronautical navigation data, military mission planning software, and flight dispatch suite supporting air mobility, tanker rendezvous, and tactical route optimization.
-
-
-
-- **[Simio](https://simio.com)**  
-
-  3D object-oriented discrete-event simulation and digital twin platform used in defense logistics, supply-chain sustainment, and base-operations capacity planning under uncertainty.
-
-
-
-- **[AnyLogic](https://anylogic.com)**  
-
-  Multi-method simulation modeling platform combining agent-based, discrete-event, and system dynamics modeling for military logistics, troop movement, and theater-level operational planning.
-
-
-
-- **[Monday.com (Enterprise / Gov)](https://monday.com)**  
-
-  Cloud work operating system and visual project tracker used by operations and engineering teams to coordinate cross-functional timelines, resource allocation, and readiness checklists.
-
-
-
-- **[Asana (Enterprise / Gov)](https://asana.com)**  
-
-  Collaborative work management and operational planning platform enabling teams to structure complex multi-stage programs, dependencies, milestones, and status reporting.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Mission Planning (Gotham & Gaia)](https://palantir.com)** | Collaborative geospatial mission planning platform allowing commanders and operators to synchronize multi-domain assets, model terrain constraints, manage intelligence overlays, and execute real-time operational plans. | ~$145,000/yr per server core (or ~$7,300/mo cloud benchmark; enterprise quote) | No self-serve free tier; constrained Proof-of-Concept (POC) pilots via direct government/enterprise sales | ~$423.6B market cap ($4.48B FY25 rev) |
+| **[Anduril Lattice OS](https://anduril.com)** | Autonomous mission command-and-control platform enabling operators to task unmanned air, ground, and maritime systems, define dynamic geofences, and coordinate multi-asset missions in real time. | Custom defense contract / GSA schedule pricing | **Lattice Sandboxes**: Free forever for developers with simulated data and unlimited API calls via Lattice SDK | $61B valuation ($2.2B 2025 rev; ~$4.3B 2026 est.) |
+| **[Shield AI (Hivemind Mission Autonomy)](https://shield.ai)** | Autonomous mission planning and execution software empowering drones and defense aircraft to dynamically re-plan routes and execute complex objectives in GPS- and communications-denied environments. | Custom defense / OEM enterprise contract | No self-serve free trial; evaluation via government risk-reduction phases and live operational demos | $12.7B–$28.8B valuation ($300M 2025 rev; $540M+ 2026 est.) |
+| **[Jeppesen Military Solutions](https://jeppesen.com)** | Global aeronautical navigation data, military mission planning software, and flight dispatch suite supporting air mobility, tanker rendezvous, and tactical route optimization. | Custom fleet & regional chart coverage quote | No public free tier; targeted product demos & feature trials (e.g., Cost Index Optimization) upon sales request | $10.55B valuation (acquired by Thoma Bravo from Boeing) |
+| **[ForeFlight Military Flight Bag](https://foreflight.com)** | Integrated electronic flight bag (EFB) and tactical aviation mission planning platform offering military charting, low-level route planning, airspace hazard overlays, and performance calculations. | $130/yr (Starter); $1,100+/yr (MFB One / Pro) | **30-day free trial** for select advanced packages & MFB One | $10.55B valuation (part of Boeing Digital Aviation / Thoma Bravo deal) |
+| **[Monday.com (Enterprise / Gov)](https://monday.com)** | Cloud work operating system and visual project tracker used by operations and engineering teams to coordinate cross-functional timelines, resource allocation, and readiness checklists. | $9/seat/mo (Basic, billed annually; 3-seat minimum = $27/mo) | **Free Forever**: Up to 2 seats, max 3 boards, 200 items total, no automations/integrations | ~$2.6B–$3.3B market cap ($1.23B FY25 rev) |
+| **[Asana (Enterprise / Gov)](https://asana.com)** | Collaborative work management and operational planning platform enabling teams to structure complex multi-stage programs, dependencies, milestones, and status reporting. | $10.99/user/mo (Starter, billed annually) | **Free Personal**: Up to 2 users, unlimited tasks/projects, no Timeline/Gantt, rules, or custom fields | ~$1.71B–$1.93B market cap ($790.8M FY26 rev) |
+| **[Esri ArcGIS Defense & Military Tools](https://esri.com)** | Comprehensive enterprise geospatial intelligence (GEOINT) and mission planning suite providing 3D terrain analysis, viewshed/line-of-sight modeling, mobility corridors, and tactical symbology (MIL-STD-2525). | $100/yr (Personal/Student); commercial Creator/Pro tiers from ~$700+/yr | **21-day free trial** (ArcGIS Online & Pro) with multi-user access and 400 service credits | Private (~$1.1B–$1.3B+ annual rev) |
+| **[AnyLogic](https://anylogic.com)** | Multi-method simulation modeling platform combining agent-based, discrete-event, and system dynamics modeling for military logistics, troop movement, and theater-level operational planning. | $699 (University Researcher); ~$3,190+ (Commercial Pro) | **Free PLE (Personal Learning Edition)**: Non-commercial only; max 10 agent types, 50k dynamic agents, 5 model-time hours/run | Private (~$10M–$20M est. annual rev) |
+| **[Simio](https://simio.com)** | 3D object-oriented discrete-event simulation and digital twin platform used in defense logistics, supply-chain sustainment, and base-operations capacity planning under uncertainty. | ~$1,000+/user/mo (Commercial quote) | **30-day free trial** of full software (models cannot migrate to production); free academic/student grants | Private (~$6M–$10M est. annual rev) |
 
 
 
